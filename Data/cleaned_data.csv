@@ -1,0 +1,10 @@
+name,age,email,salary,hire_date,department
+John Doe,28.0,john@company.com,75000.0,2020-01-15,Sales
+Jane Smith,34.0,jane.smith@company.com,85000.0,2019-03-22,Engineering
+Bob Johnson,,bob@company.com,,2021-06-10,Finance
+Alice Brown,29.0,alice@company.com,80000.0,,Marketing
+Charlie Davis,45.0,charlie_c@company.com,95000.0,2018-11-30,Sales
+,31.0,diana@company.com,72000.0,2020-09-05,Engineering
+Eve Wilson,26.0,eve@company.com,70000.0,2022-02-14,
+Frank Miller,52.0,frank.miller@company.com,105000.0,2017-05-20,Management
+Grace Lee,29.0,grace@company.com,82000.0,2020-04-11,Engineering
